@@ -1,0 +1,7 @@
+{
+  "model": "resnet18",
+  "image_size": 224,
+  "classes": 10,
+  "optimizer": "adam",
+  "epochs": 15
+}
